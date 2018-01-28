@@ -30,3 +30,6 @@
 * topics: areas, topics, agents
 
 ### pentaho_data_integration:repository
+* context
+* integrate
+* 

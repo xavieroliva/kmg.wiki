@@ -1,18 +1,18 @@
 ### FILESYSTEM
-* **[[filecsv]]**(value,headers,separator,fields,filter)
-* **[fileload](filename)**
-* **[folder](folder,pattern,extension)**
-* **[filepattern](filename,pattern,fields)**
-* **[filepatternline](filename,pattern,fields)**
-* **[filerow](filename)**
+* **[[filecsv]]**(value,headers,separator,fields,filter) as properties[]
+* **[[fileload]]**(filename) as content
+* **[[folder]]**(folder,pattern,extension) as file_properties
+* **[[filepattern]]**(filename,pattern,fields) as properties[]
+* **[[filepatternline]]**(filename,pattern,fields) as properties[]
+* **[[filerow]]**(filename) as properties[]
 ### SHELL
-* **[cmd](command)**
+* **[[cmd]]**(command) as content
 ### HTTP
-* **[http](method,url,publisher_results,publisher_errors,publisher_headers,publisher_status)**
+* **[[http]]**(method,url,publisher_results,publisher_errors,publisher_headers,publisher_status)
 ### DATABASE
-* **[mysqlsql](sql,fields)**
-* **[mysqltable](schema,table)**
-* **[neo4j](cypher,cypher_file)**
+* **[[mysqlsql]]**(sql,fields)
+* **[[mysqltable]]**(schema,table)
+* **[[neo4j]]**(cypher,cypher_file)
 * [elasticsearch](index,key,properties)
 ### PATTERN
 * **[extract](value,pattern,fields)**
